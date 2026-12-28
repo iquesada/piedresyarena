@@ -102,3 +102,11 @@
   en:
     name: "Colombia, El Dorado route"
     country: "Colombia"
+- id: "colombia-2023"
+  name: "Colombia, de Bogotá a Armenia"
+  year: 2023
+  country: "Colombia"
+  color: "#8338ec"
+  en:
+    name: "Colombia, from Bogotá to Armenia"
+    country: "Colombia"
