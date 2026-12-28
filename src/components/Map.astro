@@ -2,7 +2,7 @@
 import { getCollection } from 'astro:content';
 import { getImage } from 'astro:assets';
 import { formatDate, t, toLocale } from '../i18n';
-import { allStages, stagePath, tripPath, tripText } from '../lib/content';
+import { allStages, stagePath, tripPath, tripText, type Stage } from '../lib/content';
 import { tracks } from '../pages/tracks/[trip].json';
 
 interface Props {
@@ -13,6 +13,18 @@ interface Props {
 const { overlay } = Astro.props;
 const locale = toLocale(Astro.currentLocale);
 const stages = await allStages(locale);
+
+/** Two stages closer than this (km), of any trip, get their pins side by side; otherwise one hides the other. */
+const SAME_PLACE = 0.5;
+/** The side of its place a stage's pin goes on, when it shares the place: the earlier stage on the left. */
+function sideOf(s: Stage) {
+  const { lat, lng } = s.data;
+  const other = stages.find(
+    (o) => o !== s && 111.3 * Math.hypot(o.data.lat - lat, (o.data.lng - lng) * Math.cos((lat * Math.PI) / 180)) < SAME_PLACE,
+  );
+  return other && (stages.indexOf(s) < stages.indexOf(other) ? 'left' : 'right');
+}
+
 const trips = await Promise.all(
   (await getCollection('trips')).map(async (trip) => ({
     name: tripText(locale, trip).name,
@@ -26,6 +38,7 @@ const trips = await Promise.all(
           key: s.key,
           lat: s.data.lat,
           lng: s.data.lng,
+          side: sideOf(s),
           title: s.data.title,
           url: stagePath(s),
           n: t(locale, 'stage.number', { n: i + 1 }),
@@ -51,7 +64,8 @@ const trips = await Promise.all(
   import 'leaflet/dist/leaflet.css';
   import { RIDER_SVG } from '../lib/rider';
 
-  type Stage = { key: string; lat: number; lng: number; title: string; url: string; n: string; date: string; thumb: string };
+  /** side: the side of the place the pin goes on, when another stage starts there too. */
+  type Stage = { key: string; lat: number; lng: number; side?: 'left' | 'right'; title: string; url: string; n: string; date: string; thumb: string };
   /** tracks: URL of the trip's tracks file (src/pages/tracks), when some stage has one. */
   type Trip = { name: string; url: string; color: string; tracks?: string; stages: Stage[] };
   type Point = [number, number];
@@ -69,15 +83,23 @@ const trips = await Promise.all(
     attribution: `<a href="https://www.openstreetmap.org/copyright">${el.dataset.attribution}</a>`,
   }).addTo(map);
 
+  // Outline of the pin's tag and x of its tip. Side tags have the tip at the inner corner, so the two at one place
+  // don't overlap.
+  const TAGS = {
+    middle: { x: 23, path: 'M4 1h38a3 3 0 0 1 3 3v20a3 3 0 0 1-3 3H28l-5 6-5-6H4a3 3 0 0 1-3-3V4a3 3 0 0 1 3-3z' },
+    left: { x: 46, path: 'M4 1h38a3 3 0 0 1 3 3v29l-6-6H4a3 3 0 0 1-3-3V4a3 3 0 0 1 3-3z' },
+    right: { x: 0, path: 'M42 1H4a3 3 0 0 0-3 3v29l6-6h35a3 3 0 0 0 3-3V4a3 3 0 0 0-3-3z' },
+  };
+
   // The rider (src/lib/rider.ts) on a white tag pointing at the place.
-  const pin = (color: string) =>
+  const pin = (color: string, side: keyof typeof TAGS = 'middle') =>
     L.divIcon({
       className: 'pin',
       iconSize: [46, 34],
-      iconAnchor: [23, 34],
-      popupAnchor: [0, -30],
+      iconAnchor: [TAGS[side].x, 34],
+      popupAnchor: [23 - TAGS[side].x, -30], // over the middle of the tag
       html: `<svg viewBox="0 0 46 34" width="46" height="34" aria-hidden="true">
-        <path d="M4 1h38a3 3 0 0 1 3 3v20a3 3 0 0 1-3 3H28l-5 6-5-6H4a3 3 0 0 1-3-3V4a3 3 0 0 1 3-3z" fill="#fff" stroke="rgb(0 0 0 / .25)"/>
+        <path d="${TAGS[side].path}" fill="#fff" stroke="rgb(0 0 0 / .25)"/>
         <g transform="translate(3 2)" style="color:${color}">${RIDER_SVG}</g></svg>`,
     });
 
@@ -103,8 +125,8 @@ const trips = await Promise.all(
 
   function fit(bounds: L.LatLngBounds) {
     const { left, bottom } = covered();
-    // Pins are 46px wide and stand 34px above their point: keep them whole inside the map.
-    map.fitBounds(bounds, { paddingTopLeft: [40 + left, 50], paddingBottomRight: [40, 20 + bottom], maxZoom: 9 });
+    // Pins stand 34px above their point and reach up to 46px to one side: keep them whole inside the map.
+    map.fitBounds(bounds, { paddingTopLeft: [50 + left, 50], paddingBottomRight: [50, 20 + bottom], maxZoom: 9 });
   }
 
   // A stage popup is a small photo tile linking to the stage, built with DOM nodes (no HTML strings from content).
@@ -152,7 +174,7 @@ const trips = await Promise.all(
       .on('click', () => fit(bounds))
       .addTo(tripPins);
     for (const s of trip.stages) {
-      L.marker([s.lat, s.lng], { icon, title: s.title, alt: s.title, riseOnHover: true })
+      L.marker([s.lat, s.lng], { icon: s.side ? pin(trip.color, s.side) : icon, title: s.title, alt: s.title, riseOnHover: true })
         .bindPopup(popupFor(trip, s), { className: 'popup', maxWidth: 240, minWidth: 240 })
         // Keep the open popup clear of the overlay.
         .on('popupopen', (e) => {
