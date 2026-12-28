@@ -184,6 +184,8 @@ const versions = switchTo && { [locale]: canonical, [other]: new URL(switchTo, A
     .prose blockquote { margin-inline: -3rem; }
     .prose figure, .prose .gallery { margin-inline: calc((min(100vw, var(--wide)) - var(--measure)) / -2); }
     .prose .gallery { grid-template-columns: repeat(4, 1fr); }
+    /* Two photos fill the row between them. */
+    .prose .gallery:has(> p:nth-child(2):last-child) { grid-template-columns: 1fr 1fr; }
     .prose figcaption { padding-inline: 0; max-width: var(--measure); margin: 0 auto; }
   }
 </style>
