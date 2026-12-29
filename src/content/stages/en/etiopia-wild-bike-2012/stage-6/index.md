@@ -12,7 +12,7 @@ Today an easy stage awaits us, 77 kilometres of descent from 3,250 metres down t
 
 Shortly after setting off, another sunny day lets us see clearly, from the plateau we’re riding across at over 3,000 metres, the very bottom of the valley, less than 1,300 metres up. Once again Ethiopia treats our eyes to another magnificent gift.
 
-![Ethiopia, landscape](./DSCN2620.jpg)
+![Me, standing with my bike on a hillside, with a river at the bottom of the valley](./DSCN2620.jpg)
 
 The view is incredible, and once again it’s clear that the trip has been worth it. But there are still more interesting things to come.
 
@@ -40,4 +40,4 @@ Further on we come to the village of Tenta. I have to admit I have a soft spot f
 
 As we get closer to Lalibela the villages become more and more frequent. Until we reach our destination, a green spot on the bank of a river with more water than usual, which lets us have a proper swim and recover our strength for tomorrow’s stage.
 
-![Ethiopia, landscape](./DSCN2651.jpg)
+![Me, sitting on a rock with my helmet on, looking out over a valley of fields and trees](./DSCN2651.jpg)

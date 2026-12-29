@@ -17,7 +17,7 @@ Siete de la mañana. Lo que la noche anterior era un albergue abarrotado de gent
 
 Esta soledad durará poco. Me lanzo a pedalear a la contra del Camino Francés hasta León, y me encuentro con una marea de gente que lo inunda todo. Es tal el volumen de gente que me veo obligado a abandonar el camino y circular por la carretera, no hay espacio para cruzarse con los abundantes grupos de caminantes. Por fortuna, poco más de 30 kilómetros me separan de León, a donde llego en poco más de una hora. Hago una pequeña parada y cojo rumbo norte, ya en el Camino de San Salvador. Vuelvo a estar solo, otra vez.
 
-![salvador](./salvador.jpg)
+![Pista de tierra que sube junto a un talud rojizo, entre matorrales y colinas verdes](./salvador.jpg)
 
 El camino es un continuo sube-baja de pistas al principio y senderos después, muy divertidos. Atravieso una serie de pueblos que conozco de nombre pero que nunca había visitado, zonas muy bonitas que me recuerdan que Zamora ha quedado atrás y ya miramos a Asturias.
 

@@ -22,7 +22,7 @@ I’m devoted to deserts, and I’ve been lucky enough to ride through the Sahar
 
 ![Me beside a Bedouin man and his dromedary in the desert](./DSCN2367.jpg)
 
-![Iñaki in Ethiopia](./DSCN2684.jpg)
+![Me, in a helmet and backpack, above a dry mountain valley in Ethiopia](./DSCN2684.jpg)
 
 ![Me, smiling, among a group of Ethiopian children and young people crowding the camera](./etiopia_4.jpg)
 

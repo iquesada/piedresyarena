@@ -16,10 +16,10 @@ Hoy retomo la ruta en solitario. David, mi compañero de ruta en el día de ayer
 
 El antiguo puente del ferrocarril sobre el río, ya en desuso, es utilizado hoy en día por los peregrinos que van de camino a Benavente. Eso sí, circular sobre él con la bici cargada es bastante peligroso, hay que hacerlo con mucho cuidado.
 
-![Puente ferrocarril Benavente](./benavente.jpg "Puente ferrocarril Benavente")
+![Mi bicicleta cargada entre los raíles de un viejo puente de hierro, rodeado de árboles](./benavente.jpg "Puente ferrocarril Benavente")
 
 Pocos kilómetros más adelante el camino pasa por Benavente, donde aprovecho para descansar un rato. La ruta continúa por caminos y carreteras secundarias, atravesando grandes campos ya mucho más verdes que en la provincia de Zamora. Sin grandes cambios en el paisaje llego a La Bañeza, donde aprovecho para darle una vuelta al famoso circuito de motos y hacer una parada para comer. 
 
-![capilla](./capilla.jpg)
+![Iglesia de piedra con un nido de cigüeñas en lo alto del campanario, tras unos árboles](./capilla.jpg)
 
 Sin mucho más que destacar, llego a Hospital de Órbigo y me uno al Camino Francés. Es impresionante ver la cantidad de gente que mueve este camino, he viajado prácticamente solo desde Béjar hasta aquí y, al llegar a Hospital de Órbigo, me encuentro con un pueblo abarrotado de caminantes. No es que me moleste la compañía, pero lo del Camino Francés en verano es demasiado, en mi opinión. Sólo me queda hacerlo a la contra hasta León para abandonarlo justo ahí dirección a Oviedo, por el camino del Salvador.

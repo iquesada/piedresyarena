@@ -16,12 +16,12 @@ Siendo de Oviedo, lo más lógico parecía empezar desde aquí y realizar el cam
 
 Nos despedimos, mi padre se vuelve para Oviedo y yo sigo viaje en solitario. Subo la Cabruñana con un tremendo calor. Me sobran las botas de invierno y el pantalón largo, pero es lo que hay. No puedo cargar con ropa de invierno y de verano si no quiero ir con exceso de equipaje y, a decir verdad, ni me lo había planteado. La subida es dura, por asfalto pero muy empinada. Una vez arriba, bajo rápidamente hasta La Doriga y, en Cornellana, hago otra parada para reponer fuerzas. Hay que subir La Espina y esto ya es serio, es la primera subida dura de verdad y los kilómetros del día se empiezan a notar. Salgo por un precioso camino, duro, roto y húmedo. Tengo que bajarme a empujar un par de veces.
 
-![salas](./salas.jpg "Subiendo la Espina")
+![Valle de prados verdes y bosques, con una granja abajo y montañas al fondo](./salas.jpg "Subiendo la Espina")
 
 Salgo a la carretera y vuelvo a coger otro camino, embarrado al principio y seco después de unos cientos de metros. Desde ahí, carretera hasta Tineo. Y vaya cómo se pega. Sopla un viento en contra muy fuerte y avanzo muy despacio. Hago una parada en Tineo a comer, el plan es ir a dormir a Campiello. Salgo de Tineo evitando el camino, se desvía por un monte muy empinado y ya voy escaso de fuerzas, sólo me desvío de la carretera cuando el camino es claramente descendente. En uno de estos desvíos me meto en una especie de carril de bobsleigh cubierto de hojas hasta los ejes de las ruedas, tan bonito como peligroso dado lo desigual del terreno.
 
-![Carril de bobsleigh](./bobsleigh.jpg "Carril de bobsleigh")
+![Camino hundido cubierto de hojas secas, entre un muro de piedra con musgo y un talud del bosque](./bobsleigh.jpg "Carril de bobsleigh")
 
 Adelanto a un peregrino, el único que he visto en todo el día, y llego a Campiello. El albergue Rodrigo es muy bonito y confortable, y lo tengo todo para mí solo. Un poco frío por la noche tal vez, pero no me impide dormir como un lirón. Mañana, más.
 
-![Albergue Rodrigo, en Campiello](./albergue_rodrigo.jpg "Albergue Rodrigo, en Campiello")
+![Patio enlosado entre casas de piedra y madera, con un corredor y macetas](./albergue_rodrigo.jpg "Albergue Rodrigo, en Campiello")

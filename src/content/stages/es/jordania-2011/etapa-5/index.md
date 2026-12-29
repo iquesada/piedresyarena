@@ -17,23 +17,23 @@ Después del día de descanso (por llamarlo de alguna manera, ya que la visita a
 
 Por fin íbamos a tener una etapa completa sin asfalto, todo iban a ser piedres y arena. No hay que decir que yo estaba encantado… Salimos por una pista ancha, con mucha piedra, a más de 1.600 metros de altura. Rápidamente entraríamos en el desierto. Largas pistas, cielo azul y, a lo lejos, la arena. Estaba entusiasmado.
 
-![Jordania caminos](./DSCN2343.jpg)
+![Rueda delantera de una bici en primer plano, con una pista que cruza el desierto pedregoso](./DSCN2343.jpg)
 
 Dentro de un rato íbamos a llegar a un pequeño poblado, donde íbamos a tener la oportunidad de pasar un rato con unos nómadas y disfrutar de un té y una buena conversación en una de sus tiendas. Otra vez nos iban a demostrar que siempre hay tiempo para atender a una visita.
 
-![Jordania nómadas](./DSCN2351.jpg)
+![Tres nómadas a la entrada de su tienda, en una llanura de arena con montañas rocosas](./DSCN2351.jpg)
 
 Tras el té con los nómadas nos íbamos a adentrar en el desierto. El viento empezó a soplar muy fuerte y empecé a echar de menos, una vez más, disponer de unas gafas de ventisca. Pero no las tenía, así que no quedaba más remedio que echarse un pañuelo a la cara y taparse todo lo posible.
 
-![Jordania grupo](./Grouphuddle.jpg)
+![El grupo en corro visto desde abajo, con cascos, gafas de sol y pañuelos en la cara](./Grouphuddle.jpg)
 
 Ahora entiendo lo de los pañuelos en la cabeza, no es un capricho. La arena se colaba por todas partes, y avanzar se hacía complicado.
 
-![Jordania desierto](./DSCN2360.jpg)
+![Arena rojiza con matorrales dispersos, ante una montaña de roca](./DSCN2360.jpg)
 
 La etapa reina se estaba haciendo dura. Pero todo ese terreno que tanto nos estaba costando avanzar nos iba a devolver el favor. Poco después entraríamos en el terreno más liso, compacto y, a la postre, rápido por el que había rodado en toda mi vida. El fondo de un lago, seco desde hace años, nos iba a proporcionar este terreno. Y además, el fuerte viento soplaba ahora a favor. No hacía falta pedalear para avanzar, de hecho se hacía necesario frenar.
 
-![Jordania lago seco](./DSCN2368.jpg)
+![El fondo liso de un lago seco, con polvo levantado por el viento al pie de una montaña](./DSCN2368.jpg)
 
 Y para que veáis de qué hablo, echadle un vistazo al vídeo que grabó uno de mis compañeros.
 

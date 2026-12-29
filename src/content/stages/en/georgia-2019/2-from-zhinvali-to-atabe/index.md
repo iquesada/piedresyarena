@@ -26,7 +26,7 @@ Every so often the track crosses from one bank of the river to the other. The hi
 
 A little further on I reach Khomi, where there’s a hostel with a restaurant. I knew I’d come across it because, while planning the trip, it was one of the places I’d picked as a possible overnight stop. Although it’s too early for lunch, I do make a short stop to get my strength back, drink plenty and eat some fruit. The migraine has almost gone and my stomach has settled, so the food goes down really, really well.
 
-![Roshka](./P1110432.jpg)
+![My bike leaning against the terrace wall of a timber and stone hotel and restaurant](./P1110432.jpg)
 
 But there’s still a good handful of kilometres of track to go, and the hardest part is yet to come. For more than an hour, this will be my view:
 

@@ -10,12 +10,12 @@ Now that I’ve joined the Camino Francés, the French Way, I come across people
 
 The morning is cold but sunny; soon the sun starts to warm things up, and only the shady stretches of woodland remind me that it’s winter.
 
-![Nearing Santiago de Compostela](./santiago2.jpg "Nearing Santiago de Compostela")
+![My bike with green panniers in front of big stepping stones across a river in the woods](./santiago2.jpg "Nearing Santiago de Compostela")
 
 The paths are easy and pretty until a few kilometres from Santiago de Compostela, where it’s one minor road after another. And so, almost without realising, I arrive in Santiago.
 
-![Santiago Cathedral, under restoration](./santiago1.jpg "Santiago Cathedral, under restoration")
+![Baroque façade with one tower clear and the other covered in scaffolding and blue sheeting](./santiago1.jpg "Santiago Cathedral, under restoration")
 
 My first Camino is over. All that’s left is to celebrate with seafood and Ribeiro wine; we are in Galicia, after all. It’s been four days, cold and hard, but very, very beautiful.
 
-![Ramón María del Valle-Inclán](./santiago3.jpg "Ramón María del Valle-Inclán")
+![Me, sitting on a bench with my legs crossed, next to the bronze statue of a man with a long beard and glasses](./santiago3.jpg "Ramón María del Valle-Inclán")

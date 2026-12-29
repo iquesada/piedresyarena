@@ -18,11 +18,11 @@ La primera etapa, aunque parezca mentira, empieza en Oviedo. Eso sí, en coche, 
 
 Rumbo norte y sin prisa avanzo por unos caminos con buen firme y prácticamente sin curvas. Con mucha fortuna voy esquivando la tormenta, o la tormenta me esquiva a mí, no lo tengo claro. Lo que sí es evidente es que nos hemos tanteado mucho, paso por caminos muy mojados y veo las nubes y los relámpagos no muy lejos. El camino no parece muy transitado. Por un lado, no me encuentro con ningún peregrino durante toda la mañana, y por otro, veo que los caminos requieren un mantenimiento que no se ha realizado en mucho tiempo. Hay determinadas zonas en las que tengo que abandonar el camino y tomar la carretera tras una cómica escena en la que desaparezco literalmente entre una vegetación más alta que yo. No obstante, la calzada de Béjar se adueña del paisaje. Es ancha y con buen firme, y el paisaje es muy bonito.
 
-![Calzada de Béjar](./calzada-de-bejar-1.jpg "Calzada de Béjar")
+![Pista de grava recta junto a una valla de alambre, con nubes de tormenta y una marca amarilla en un poste](./calzada-de-bejar-1.jpg "Calzada de Béjar")
 
 Los caminos no son muy complicados y avanzo rápido. Dado que el final de etapa es en Salamanca, el plan es llegar temprano para poder visitar la ciudad. Pero antes hay que subir al Pico de Dueñas, de 1.140 metros de altura. Un bonito sendero, totalmente ciclable, asciende bruscamente hasta el pico.
 
-![Subiendo al Pico de Dueñas](./calzada-de-bejar-alto.jpg "Subiendo al Pico de Dueñas")
+![Llanura de hierba seca con encinas y arbustos dispersos, un panel informativo y montañas a lo lejos](./calzada-de-bejar-alto.jpg "Subiendo al Pico de Dueñas")
 
 El silencio sólo se rompe por el sonido de la planta eólica situada en su cumbre, y justo antes de llegar me encuentro con los dos únicos peregrinos del día.
 
@@ -30,6 +30,6 @@ Desde aquí, un bonito descenso y unos caminos muy favorables me llevan rápido 
 
 Pocos kilómetros me separan ya de Salamanca. El paisaje cambia y atravieso grandes tramos de dehesa. Cerca de Salamanca, en Aldeatejada, me detengo a contemplar los lugares donde el duque de Wellington obtuvo la victoria sobre las tropas francesas en la Batalla de los Arapiles.
 
-![Batalla de los Arapiles](./aldeatejada.jpg "Batalla de los Arapiles")
+![Mi bicicleta con alforjas verdes junto a un panel informativo con dibujos de soldados, en un campo seco](./aldeatejada.jpg "Batalla de los Arapiles")
 
 A mi espalda, Salamanca. Tras unos pocos kilómetros más cruzo el puente de entrada a tan bella ciudad. 70 kilómetros, primera etapa completada.

@@ -23,7 +23,7 @@ Siento devoción por los desiertos, y he tenido la suerte de pedalear por el Sá
 
 ![Yo junto a un beduino y su dromedario en el desierto](./DSCN2367.jpg)
 
-![Iñaki Etiopía](./DSCN2684.jpg)
+![Yo, con casco y mochila, ante un valle seco de montañas en Etiopía](./DSCN2684.jpg)
 
 ![Yo, sonriente, entre un grupo de niños y jóvenes etíopes que se apiñan ante la cámara](./etiopia_4.jpg)
 

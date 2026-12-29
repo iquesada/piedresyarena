@@ -8,7 +8,7 @@ translationKey: "mongolia-bike-challenge-2010/etapas-3-y-4"
 
 It’s been a very rough night, apparently. I slept like a log: thanks to Javi’s wise advice, I never travel without earplugs. When I wake up in the morning I find the tent shaking like mad and full of sand. There’s sand in my clothes, in my sleeping bag… I come out of the tent wrapped up to my eyes and see the organisation’s staff struggling to hold down the marquees. We’re in the middle of an incredible sandstorm, I’d never seen anything like it. It seems clear that the stage can’t go ahead, at least not in full, and we see the organisation sensibly decide to cancel it. Rest day.
 
-![Mongolia, the Gobi](./DSCN2043.jpg)
+![Three companions and me, arms round each other, on the Gobi plain, with scattered tufts of grass](./DSCN2043.jpg)
 
 13 August, fourth stage.
 

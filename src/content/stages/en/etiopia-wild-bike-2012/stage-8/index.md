@@ -10,12 +10,12 @@ The morning dawns hot again and I feel like riding, although my body is starting
 
 During a quiet spell before lunch I take the chance to chat with one of the Italians in the group, who at 70 is still riding at a very good pace. And I don’t mean a good pace for a 70-year-old, no. A good pace. As we talk, I find out he used to be a professional cyclist. Class is permanent, as they say. And on top of all that, he’s a great guy.
 
-![Forza Italia](./DSCN2720.jpg)
+![The veteran Italian cyclist, in a helmet and red backpack, smiling as he rides past some trees](./DSCN2720.jpg)
 
 We reach the village of Gashena, the spot chosen for lunch. It’s an ugly village, but full of life. One of Ethiopia’s few tarmac roads runs through it, the first we’ve seen in several days.
 
 We use our visit to the village to recharge our batteries and carry on north. The landscape becomes greener and greener and less poor, so to speak. At least people have more or less fertile land on which to grow their food.
 
-![Ethiopia, hut](./DSCN2727.jpg)
+![Round stone and timber hut with a thatched roof, surrounded by green plants](./DSCN2727.jpg)
 
 It’s been a long way, but we’re very close to our destination. The Lalibela river is waiting to give us a lovely place to pitch our camp. The last camp of this trip.
