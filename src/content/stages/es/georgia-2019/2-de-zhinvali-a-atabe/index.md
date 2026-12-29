@@ -34,7 +34,7 @@ La pista va cruzando, cada poco, de un margen al otro del río. Cuanto más voy 
 
 Poco más adelante llego a Khomi, donde hay un albergue con restaurante. Sabía que me lo iba a encontrar porque, durante la preparación del viaje, fue uno de los posibles lugares que había elegido para dormir. Aunque es demasiado temprano para comer, sí que hago un pequeño alto para reponer fuerzas, hidratarme y comer algo de fruta. La migraña casi ha desaparecido y mi estómago se ha estabilizado, así que la comida sienta muy, pero que muy bien.
 
-![Roshka](./P1110432.jpg)
+![Mi bicicleta apoyada en el muro de la terraza de un hotel restaurante de madera y piedra](./P1110432.jpg)
 
 Pero aún quedan un buen puñado de kilómetros de pista, y lo más duro está por llegar. Durante más de una hora, éste será mi paisaje:
 

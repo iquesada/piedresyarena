@@ -25,6 +25,8 @@ class Page(HTMLParser):
         self.title = False
         self.urls, self.imgs = [], []
         self.bare_imgs = []  # src of the <img>s in the text (.prose) without alt text
+        self.figure_imgs, self.caption = [], None  # (src, alt) of the <img>s in the open <figure>; text of its open <figcaption>
+        self.repeated_alts = []  # src of the <img>s whose alt text is just their caption
         self.links = []  # hrefs to follow, without the hreflang ones (switcher and alternates)
         self.ids, self.fragments = set(), []  # id attributes; targets of the links within the page (href="#x")
         self.alternates, self.switcher = {}, None  # hreflang -> href of <link rel=alternate>; <a hreflang> href
@@ -34,6 +36,14 @@ class Page(HTMLParser):
     def handle_endtag(self, tag):
         if tag in ('div', 'article') and self.blocks:
             self.blocks.pop()
+        elif tag == 'figcaption' and self.caption is not None:
+            caption = self.caption.strip().lower()
+            self.repeated_alts += [src for src, alt in self.figure_imgs if caption and alt.strip().lower() == caption]
+            self.caption = None
+
+    def handle_data(self, data):
+        if self.caption is not None:
+            self.caption += data
 
     def inside(self, cls):
         return any(cls in classes for classes in self.blocks)
@@ -73,8 +83,13 @@ class Page(HTMLParser):
             self.blocks.append(classes)
         elif tag == 'iframe' and self.inside('embed'):
             self.embeds[-1] += 1
+        if tag == 'figure':
+            self.figure_imgs = []
+        elif tag == 'figcaption':
+            self.caption = ''
         if tag == 'img':
             self.imgs.append(a.get('src') or '')
+            self.figure_imgs.append((a.get('src') or '', a.get('alt') or ''))
             if self.inside('prose') and not (a.get('alt') or '').strip():
                 self.bare_imgs.append(a.get('src') or '')
         for key in ('href', 'src'):
@@ -178,6 +193,7 @@ def check(dist: Path, content: Path, public: bool) -> list[str]:
             errors.append(f'{rel}: literal ![')
         errors += [f'{rel}: image not optimized: {src}' for src in page.imgs if not src.startswith('/_astro/')]
         errors += [f'{rel}: photo without alt text: {src}' for src in page.bare_imgs]
+        errors += [f'{rel}: alt text repeats the caption: {src}' for src in page.repeated_alts]
         errors += [f'{rel}: link to missing #{x}' for x in page.fragments if x not in page.ids]
         for url in page.urls:
             path = internal(dist, url, f)

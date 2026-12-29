@@ -18,6 +18,6 @@ I feel the temperature rise as I cross to the other side. From here on, I just l
 
 Before reaching the finish, I stop at a small bar for a bite to eat. It’s run by a very friendly family. The woman speaks Italian, and bit by bit we manage to understand each other. She tells me she works several months a year in Italy, at the grape harvest (or so I gather). Anyway, I was only planning to order something to fill my stomach, but I end up eating the best <a href="https://en.wikipedia.org/wiki/Khinkali">khinkali</a> of the whole trip. I have to admit, though, that I got carried away by greed and ate more than I should have. Luckily, the road is still in my favour!
 
-![Khinkali](./khinkali.jpg)
+![Plate of khinkali, large boiled dumplings, on a wooden table](./khinkali.jpg)
 
 The last stretch is an up-and-down on tarmac that I find quite a slog. After more than 100 kilometres I arrive at the same hotel in Zhinvali where I stayed three days ago.

@@ -26,6 +26,6 @@ Noto la subida de temperatura al cambiar de vertiente. De ahora en adelante, me 
 
 Antes de llegar a destino, paro en un pequeño bar para comer algo. Lo lleva una familia muy simpática. La mujer habla italiano, y así poco a poco nos vamos entendiendo. Me cuenta que trabaja varios meses al año en Italia, en la vendimia (o eso quiero entender) . Total, que pensaba en pedir algo para llenar el estómago, sin más, pero acabo comiendo los mejores <a href="https://es.wikipedia.org/wiki/Khinkali">khinkalis</a> de todo el viaje. Eso sí, he de reconocer que me dejé llevar por la gula y comí más de la cuenta. Afortunadamente, ¡el camino sigue siendo favorable!
 
-![Khinkali](./khinkali.jpg)
+![Plato de khinkali, grandes empanadillas de masa cocida, en una mesa de madera](./khinkali.jpg)
 
 El último tramo es un sube y baja de asfalto que se me hace bastante pesado. Después de más de 100 kilómetros llego al mismo hotel de Zhinvali donde he estado hace ya tres días.

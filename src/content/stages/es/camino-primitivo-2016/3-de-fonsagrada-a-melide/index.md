@@ -16,7 +16,7 @@ Así pues, arranco por la mañana sin dilación, intentando hacer kilómetros. E
 
 Finalmente voy perdiendo altura y los caminos son mucho más transitables. Entro en una zona de caminos de piedra con muy buen firme y muy, muy bonitos, por los que es fácil pedalear y disfruto como un niño. Está siendo una de las partes del camino más divertidas para rodar con las alforjas.
 
-![En algún lugar entre Fonsagrada y Melide](./fonsagrada.jpg "En algún lugar entre Fonsagrada y Melide")
+![Camino de grava entre árboles sin hojas, algunos cubiertos de hiedra](./fonsagrada.jpg "En algún lugar entre Fonsagrada y Melide")
 
 Estos caminos me acercan a Lugo, una ciudad que me gusta mucho y tengo ganas de volver a visitar. Además, en el centro de la ciudad hay una quesería especializada, Queixería Praza do Campo, en la que tengo intención de pararme a hacer unas compras. Una vez localizada, hago mis compras y aprovecho para comer algo.
 
@@ -28,4 +28,4 @@ Y voy entrando en calor, al menos todo lo que me deja la intensa humedad de este
 
 Tras salir a comer y comprar algo, vuelvo al albergue donde dos caminantes, un coreano y un suizo, me invitan a cenar. El coreano ha preparado pasta con marisco a su estilo (picante como el infierno) y yo aprovecho para sacar los quesos comprados en Lugo para corresponder con la invitación. Una cena inesperada en un magnífico día.
 
-![Cena en Melide](./IMG-20160202-WA0001.jpg "Cena en Melide")
+![Los dos caminantes y yo, sonrientes, a la mesa con platos de pasta](./IMG-20160202-WA0001.jpg "Cena en Melide")

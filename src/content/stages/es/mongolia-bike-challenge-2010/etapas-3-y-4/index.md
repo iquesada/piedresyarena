@@ -16,7 +16,7 @@ Día 12, tercera etapa.
 
 La noche ha sido muy movida, al parecer. Yo dormí como un lirón, gracias a los sabios consejos de Javi nunca viajo sin tapones para los oídos. Cuando me despierto por la mañana compruebo que la tienda se mueve muchísimo y está llena de arena, tengo arena en la ropa, en el saco… salgo de la tienda tapado hasta los ojos y compruebo cómo los efectivos de la organización se afanan en sujetar las carpas. Estamos viviendo una tormenta de arena impresionante, nunca había visto nada igual. Parece claro que la etapa no se va a poder realizar, al menos en su totalidad, y comprobamos cómo, con buen criterio, la organización decide suspender la etapa. Jornada de descanso.
 
-![Mongolia Gobi](./DSCN2043.jpg)
+![Tres compañeros y yo, abrazados, en la llanura del Gobi, con matas de hierba dispersas](./DSCN2043.jpg)
 
 Día 13, cuarta etapa.
 

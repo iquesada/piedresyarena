@@ -10,11 +10,11 @@ The first stage, believe it or not, starts in Oviedo. By car, mind you, and very
 
 Heading north and in no hurry, I ride along tracks with a good surface and hardly a bend. With a lot of luck I keep dodging the storm, or the storm keeps dodging me, I’m not sure which. What is clear is that we’ve been sizing each other up all morning: I ride along very wet tracks and see the clouds and the lightning not far off. The route doesn’t seem to get much traffic. For one thing, I don’t meet a single pilgrim all morning, and for another, I can see the tracks need maintenance they haven’t had for a long time. In some places I have to leave the track and take the road, after a comic scene in which I literally disappear into vegetation taller than me. Even so, the Calzada de Béjar takes over the landscape. It’s wide with a good surface, and the scenery is very pretty.
 
-![Calzada de Béjar](./calzada-de-bejar-1.jpg "Calzada de Béjar")
+![Straight gravel track beside a wire fence, with storm clouds and a yellow mark on a post](./calzada-de-bejar-1.jpg "Calzada de Béjar")
 
 The tracks aren’t very tricky and I make quick progress. Since the stage ends in Salamanca, the plan is to get there early so I can see the city. But first there’s the climb up the Pico de Dueñas, 1,140 metres high. A pretty trail, rideable all the way, climbs steeply to the top.
 
-![Climbing the Pico de Dueñas](./calzada-de-bejar-alto.jpg "Climbing the Pico de Dueñas")
+![Plain of dry grass with scattered holm oaks and shrubs, an information panel and mountains in the distance](./calzada-de-bejar-alto.jpg "Climbing the Pico de Dueñas")
 
 The silence is broken only by the hum of the wind farm on the summit, and just before I get there I meet the only two pilgrims of the day.
 
@@ -22,6 +22,6 @@ From here, a lovely descent and some very kind tracks take me quickly to <em>San
 
 Only a few kilometres separate me from Salamanca now. The landscape changes and I cross long stretches of dehesa, the open oak pastureland of western Spain. Near Salamanca, in Aldeatejada, I stop to take in the place where the Duke of Wellington defeated the French troops at the Battle of the Arapiles, the Battle of Salamanca in English history books.
 
-![Battle of the Arapiles](./aldeatejada.jpg "Battle of the Arapiles")
+![My bike with green panniers beside an information panel with drawings of soldiers, in a dry field](./aldeatejada.jpg "Battle of the Arapiles")
 
 Behind me, Salamanca. A few more kilometres and I cross the bridge into this beautiful city. 70 kilometres, first stage done.

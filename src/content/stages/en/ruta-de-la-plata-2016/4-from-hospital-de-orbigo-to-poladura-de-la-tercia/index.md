@@ -9,7 +9,7 @@ Seven in the morning. What last night was a hostel crammed with people has becom
 
 This solitude won’t last long. I set off pedalling the wrong way along the French Way as far as León, and run into a tide of people flooding everything. There are so many that I’m forced to leave the path and ride on the road; there’s no room to get past the countless groups of walkers. Luckily, León is only just over 30 kilometres away, and I get there in little more than an hour. I make a short stop and head north, now on the Camino de San Salvador. I’m on my own again, once more.
 
-![salvador](./salvador.jpg)
+![Dirt track climbing beside a reddish bank, among scrub and green hills](./salvador.jpg)
 
 The route is a constant up and down, on tracks at first and then on trails, great fun. I pass through a string of villages I know by name but had never visited, really pretty areas that remind me that Zamora is behind me and we’re now looking towards Asturias.
 

@@ -8,10 +8,10 @@ Today I’m back to riding alone. David, my riding companion yesterday, turns we
 
 The old railway bridge over the river, long out of use, is now used by pilgrims on their way to Benavente. Mind you, riding over it with a loaded bike is pretty dangerous; you have to take great care.
 
-![Railway bridge, Benavente](./benavente.jpg "Railway bridge, Benavente")
+![My loaded bike between the rails of an old iron bridge, surrounded by trees](./benavente.jpg "Railway bridge, Benavente")
 
 A few kilometres further on, the route passes through Benavente, where I take the chance to rest for a while. The route carries on along tracks and minor roads, through big fields, much greener now than in the province of Zamora. With no great change in the landscape I reach La Bañeza, where I take the chance to do a lap of the famous motorbike circuit and stop for lunch.
 
-![chapel](./capilla.jpg)
+![Stone church with a storks’ nest on top of its bell tower, behind some trees](./capilla.jpg)
 
 With not much else to report, I reach Hospital de Órbigo and join the Camino Francés, the French Way. It’s amazing to see how many people this route draws. I’ve ridden practically alone from Béjar to here and, on arriving in Hospital de Órbigo, I find a village packed with walkers. Not that I mind the company, but the French Way in summer is too much, in my opinion. All that’s left is to ride it the wrong way as far as León and leave it right there, heading for Oviedo along the Camino de San Salvador, the pilgrim route from León to Oviedo.

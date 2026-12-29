@@ -16,11 +16,11 @@ elevation: 1284
 
 La noche ha sido muy calurosa, creo que este saco no es el más apropiado para Etiopía. De hecho, ningún saco es apropiado para Etiopía. Desayunamos fuerte, un largo ascenso nos espera nada más salir para remontar desde los 1.300 metros de altura a los que nos encontramos hasta los 2.150 metros. Me junto con José María, un gran ciclista tarraconense y vamos ganando altura poco a poco. El sol aprieta de lo lindo y es difícil mantenerse hidratado.
 
-![Etiopía, camino a Fetra](./DSCN2455.jpg)
+![Yo, con casco y gafas de sol, apoyado en la bici ante un amplio valle, camino a Fetra](./DSCN2455.jpg)
 
 Finalmente llegamos a la cima, donde se encuentra el pueblo de Fetra. Sus animadas calles nos esperan, aunque lo que más nos apetece es beber algo fresquito. Ni que decir tiene que nuestra visita revoluciona el pueblo, y todos quieren ver qué hacen esos <em>marcianos</em> que han llegado a su pueblo.
 
-![Etiopía personas](./etiopia_2.jpg)
+![Decenas de niños y adultos nos miran desde el otro lado de una barandilla, con un gran árbol detrás](./etiopia_2.jpg)
 
 Hacemos una interesante visita al mercado del pueblo. Opino que los mercados son el lugar que mejor te enseña cómo vive la gente. Qué compra, o mejor dicho, de qué dispone.
 

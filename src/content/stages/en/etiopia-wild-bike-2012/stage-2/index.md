@@ -8,11 +8,11 @@ translationKey: "etiopia-wild-bike-2012/etapa-2"
 
 The night was very hot; I don’t think this sleeping bag is the right one for Ethiopia. In fact, no sleeping bag is right for Ethiopia. We have a big breakfast, as a long climb awaits us straight out of camp, taking us from the 1,300 metres we’re at up to 2,150 metres. I team up with José María, a great cyclist from Tarragona, and we gain height little by little. The sun is beating down and it’s hard to stay hydrated.
 
-![Ethiopia, on the way to Fetra](./DSCN2455.jpg)
+![Me, in a helmet and sunglasses, leaning on my bike above a wide valley on the way to Fetra](./DSCN2455.jpg)
 
 At last we reach the top, where the village of Fetra stands. Its lively streets are waiting for us, although what we really fancy is something cold to drink. Needless to say, our visit turns the village upside down, and everyone wants to see what these <em>Martians</em> who’ve landed in their village are up to.
 
-![Ethiopia, people](./etiopia_2.jpg)
+![Dozens of children and adults watching us from behind a railing, with a big tree in the background](./etiopia_2.jpg)
 
 We pay an interesting visit to the village market. In my opinion, markets are the place that best shows you how people live. What they buy or, rather, what they have to hand.
 

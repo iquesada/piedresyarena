@@ -13,24 +13,24 @@ We leave Windhoek early in the morning, without panniers, which we’re grateful
 
 It doesn’t take us long to reach Daan Viljoen. The girl on the entrance barrier charges us a small fee (bikes go free) and stops to chat with us in Spanish. She speaks it pretty well. We carry on along the road and reach the centre of Daan Viljoen, home to the campsite, the restaurant and a lovely lodge. We treat ourselves to a slap-up breakfast and set off on a short hiking trail through the inner part of Daan Viljoen. Although we, of course, will do it by bike.
 
-![Hiking trail in Daan Viljoen](./P1070075.jpg "Hiking trail in Daan Viljoen")
+![Red sign with a painted walker, an arrow and “9 KM”, in a field of dry grass](./P1070075.jpg "Hiking trail in Daan Viljoen")
 
 The trail turns out to be great fun on a bike. We enjoy the constant ups and downs and barely have to get off in the more technical sections. We’re all eyes, trying to spot an animal. We keep searching for the elusive giraffes, which have been hiding from us the whole trip.
 
-![Daan Viljoen](./P1070080.jpg "Daan Viljoen")
+![Dry hills covered in shrubs, stretching to the horizon](./P1070080.jpg "Daan Viljoen")
 
 After riding the upper part, we drop down into what looks like a dry riverbed. The riding gets tricky, but not carrying panniers lets us enjoy the terrain.
 
-![Pedalling along a dry riverbed](./P1070092.jpg "Pedalling along a dry riverbed")
+![Nines, stopped on her bike under a leafless tree, between rocky slopes](./P1070092.jpg "Pedalling along a dry riverbed")
 
 The heat, far too much of it, drives the animals to the coolest areas, which are well away from the tourists. However hard we look, we’re not lucky enough to see a single one. This is the closest we’ve come to a giraffe on this trip.
 
-![The only giraffe of the trip](./P1070093.jpg "The only giraffe of the trip")
+![Skeleton of an animal, with its spine and ribs, on the dry grass](./P1070093.jpg "The only giraffe of the trip")
 
 The ground is very abrasive and full of little thorns, which makes us extra careful. The rock grips better than tarmac, so we can ride up almost any slope. Only our legs (or lack of strength in them) force us off the bike. And the punctures… we dodge them by the skin of our teeth.
 
-![Thorns in Namibia](./P1070076.jpg "Thorns in Namibia")
+![Star-shaped thorns stuck in a bike tyre](./P1070076.jpg "Thorns in Namibia")
 
 With the trail done, we go back to the restaurant where we started to relax a little before returning to Windhoek. All that’s left is to pack the bikes, put them on the plane and go home. The worst part of the trip, no doubt about it. Going back is hard: it’s been many days of adventure, uncertainty, sleeping in a tent, companionship and supporting each other when things went wrong. Now it’s back to reality. Time to go our separate ways, although lots of people who love us are waiting for us and we can’t wait to see them. There’s the story to write and more dreaming to do. The future will be tough, but who knows whether we’ll live a similar adventure again… or a better one? What’s clear is that I’ve had the best of company, without which none of this would have been possible. Thank you, Nines!!
 
-![End of the adventure](./namibia.jpg "End of the adventure")
+![Collage: Nines and me with the bikes, the two of us toasting with drinks cans, and a swimming pool](./namibia.jpg "End of the adventure")

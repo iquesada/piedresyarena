@@ -20,7 +20,7 @@ Hoy nos espera una etapa fácil, 77 kilómetros de descenso desde los 3.250 metr
 
 Al poco de salir, otro soleado día nos permite ver con claridad, desde los más de 3.000 metros del altiplano por el que circulamos, lo más hondo del valle, a menos de 1.300 metros de altura. Nuevamente Etiopía deleita nuestra vista con otro magnífico regalo.
 
-![Etiopía paisaje](./DSCN2620.jpg)
+![Yo, de pie con mi bici en una ladera, con un río al fondo del valle](./DSCN2620.jpg)
 
 La vista es increíble, nuevamente se hace patente que el viaje ha merecido la pena. Pero aún quedan más cosas interesantes.
 
@@ -48,4 +48,4 @@ Más adelante nos encontramos con el poblado de Tenta. He de reconocer que sient
 
 Nos vamos acercando a Lalibela y los poblados se van haciendo cada vez más habituales. Hasta que llegamos a destino, una zona verde a la orilla de un río más caudaloso de lo habitual, que nos permite darnos un baño en toda regla y reponer fuerzas para la etapa de mañana.
 
-![Etiopía paisaje](./DSCN2651.jpg)
+![Yo, sentado en una roca con el casco puesto, mirando un valle de campos y árboles](./DSCN2651.jpg)

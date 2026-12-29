@@ -16,12 +16,12 @@ Ahora ya, coincidiendo con el Camino Francés, me encuentro gente a cada poco. E
 
 La mañana es fría pero soleada, pronto el sol empieza a calentar y tan sólo las zonas sombrías de bosque me recuerdan que estamos en invierno.
 
-![Llegando a Santiago de Compostela](./santiago2.jpg "Llegando a Santiago de Compostela")
+![Mi bicicleta con alforjas verdes ante un paso de grandes piedras que cruza un río en el bosque](./santiago2.jpg "Llegando a Santiago de Compostela")
 
 Los caminos son sencillos y bonitos hasta unos pocos kilómetros de Santiago de Compostela, donde las pequeñas carreteras se hacen constantes. Y así, casi sin darme cuenta, llego a Santiago.
 
-![Catedral de Santiago, en obras](./santiago1.jpg "Catedral de Santiago, en obras")
+![Fachada barroca con una torre despejada y la otra cubierta de andamios y lonas azules](./santiago1.jpg "Catedral de Santiago, en obras")
 
 Mi primer camino ha terminado. Sólo queda disfrutarlo con marisco y Ribeiro, que para algo estamos en Galicia. Han sido cuatro días, fríos y duros, pero muy, muy bonitos.
 
-![Ramón María del Valle-Inclán](./santiago3.jpg "Ramón María del Valle-Inclán")
+![Yo, sentado en un banco con las piernas cruzadas, junto a la estatua de bronce de un hombre de larga barba y gafas](./santiago3.jpg "Ramón María del Valle-Inclán")
