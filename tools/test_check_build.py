@@ -402,6 +402,23 @@ class TestAltText:
                              '<article class="prose"></article><img src="b.webp" alt="">')
         assert p.bare_imgs == []
 
+    def test_alt_that_repeats_the_caption(self, tmp_path):
+        body = '<figure><img src="/_astro/a.webp" alt="Gecko"><figcaption>Gecko</figcaption></figure>'
+        assert '/index.html: alt text repeats the caption: /_astro/a.webp' in run(tmp_path, pages={'/': page('/', body=body)})
+
+    def test_repeated_caption_ignores_case_and_outer_whitespace(self):
+        p = check_build.Page('<figure><img src="a.webp" alt="¡PELIGRO &amp; más! "><figcaption>\n¡Peligro &amp; <em>más</em>!</figcaption></figure>')
+        assert p.repeated_alts == ['a.webp']
+
+    def test_alt_different_from_the_caption(self):
+        p = check_build.Page('<figure><img src="a.webp" alt="Lagarto sobre una roca"><figcaption>Gecko</figcaption></figure>')
+        assert p.repeated_alts == []
+
+    def test_alt_is_compared_only_with_its_own_caption(self):
+        p = check_build.Page('<img src="a.webp" alt="Gecko"><figure><img src="b.webp" alt="Roca"><figcaption>Gecko</figcaption></figure>'
+                             '<figure><img src="c.webp" alt="Himba"><figcaption>Roca</figcaption></figure>')
+        assert p.repeated_alts == []
+
 
 # --- Links within the page ----------------------------------------------------------
 

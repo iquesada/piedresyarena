@@ -70,7 +70,7 @@ Stage text…
 
 - **Add a stage:** create a new folder with its `index.md` and images, then push. The folder's trip must match the `trip:` field, and `translationKey` must be `<trip>/<folder>`, or the build fails. The map, the trip page and the previous/next links update automatically. Stages are ordered by `date`; two stages on the same day are ordered by their folder name.
 - **Add a trip:** add an entry to `src/content/trips.yaml` and use its `id` as the stages' `trip`.
-- **Add images:** put them next to `index.md` and reference them with a relative path (`./photo.jpg`), each in its own paragraph. A title in quotes becomes the caption. Astro resizes and optimizes them at build time.
+- **Add images:** put them next to `index.md` and reference them with a relative path (`./photo.jpg`), each in its own paragraph. A title in quotes becomes the caption. The alt text must describe the photo, not repeat the caption: `npm run check` fails if they are the same. Astro resizes and optimizes them at build time.
 - **Line breaks:** a single newline inside a paragraph is a line break (as in WordPress), so don't hard-wrap paragraphs. Leave a blank line between paragraphs.
 - **Catch mistakes:** the build fails if a stage is missing a required field, such as its coordinates, or points to a trip or image that doesn't exist.
 - **Change interface text** (labels, buttons, date formats): edit `src/i18n/es.ts` and `src/i18n/en.ts`, not the components. A key missing from `en.ts` fails the type check.
